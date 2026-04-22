@@ -105,7 +105,7 @@ python scraping.py
 ## ディレクトリ構成
 
 ```
-scraping_sample/
+python-scraping-portfolio/
 ├── mock_server.py   # モックECサイト（Flaskサーバー）
 ├── scraping.py      # スクレイピングスクリプト
 ├── output.csv       # 出力結果（実行後に生成）
